@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <h1>Edit Post</h1>
+
+  <form action="/edit/<%= post.id %>" method="POST">
+    <input name="name" value="<%= post.name %>">
+    <input name="title" value="<%= post.title %>">
+
+    <select name="category">
+      <option>Tech</option>
+      <option>School</option>
+      <option>Life</option>
+    </select>
+
+    <textarea name="body"><%= post.body %></textarea>
+
+    <button>Save</button>
+  </form>
+
+  <a href="/">Go Back</a>
+
+</body>
+</html>

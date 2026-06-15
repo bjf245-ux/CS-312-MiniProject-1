@@ -1,0 +1,58 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial;
+  background: lightgray;
+  width: 700px;
+  margin: auto;
+  padding: 20px;
+  color: black;
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+form {
+  background: white;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+input,
+textarea,
+select,
+button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+}
+
+textarea {
+  height: 120px;
+}
+
+button {
+  background: black;
+  color: white;
+  border: none;
+}
+
+.post {
+  background: white;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.delete {
+  background: darkred;
+}
+
+a {
+  display: block;
+  margin-bottom: 10px;
+}
